@@ -1,37 +1,37 @@
 {
   "latest": {
-    "tag": "v0.1.15",
-    "version": "0.1.15",
+    "tag": "v0.1.16",
+    "version": "0.1.16",
     "assets": {
       "x86_64-linux": {
         "name": "T3-Code-x86_64.AppImage",
-        "hash": "sha256-rgdPSRFqAxLxQnS77RQONukf0ftNP/aHlZcP6cJzM6k="
+        "hash": "sha256-oqwwCLMzUkfsCX0+CdCMr0POcYf9QPRvkw8NTkMTyN4="
       },
       "aarch64-linux": {
         "name": "T3-Code-arm64.AppImage",
-        "hash": "sha256-OY10Hzxqqltus6CfzV7xKh/Aop4NeZDBo9L59U5cT78="
+        "hash": "sha256-NZ+ZC/+MlWC6qtzIg8LFUk0sUBSzdnRARLTc4LPDx/k="
       },
       "aarch64-darwin": {
-        "name": "T3-Code-0.1.15-arm64.zip",
-        "hash": "sha256-g7TmXrl0Rx1UZPQDMZ7ES3aOqklDzf13joyQuMHM6qk="
+        "name": "T3-Code-0.1.16-arm64.zip",
+        "hash": "sha256-hypai4NJwdynX6T8HgPsDqETpNqlvXjlBPzxNSSNmRo="
       }
     }
   },
   "nightly": {
-    "tag": "v0.1.16-nightly.20261211.6081",
-    "version": "0.1.16-nightly.20261211.6081",
+    "tag": "v0.1.17-nightly.20261212.6120",
+    "version": "0.1.17-nightly.20261212.6120",
     "assets": {
       "x86_64-linux": {
         "name": "T3-Code-Nightly-x86_64.AppImage",
-        "hash": "sha256-XlB5hchlWG3D37YAJOWelXjXsemePpQw2fyJQ4wqU4s="
+        "hash": "sha256-ahvpUPDijWQRi5L1yOMxBNqePwehsDM76AYd9kuQucM="
       },
       "aarch64-linux": {
         "name": "T3-Code-Nightly-arm64.AppImage",
-        "hash": "sha256-UnJ6A3wKqL5e6BkDt5RichtxUWb9pfSpjStSJFJcYxY="
+        "hash": "sha256-czwT4EESgIHRQWe3YjfALU+N8i12Fj7byLBjtHiPp1w="
       },
       "aarch64-darwin": {
-        "name": "T3-Code-0.1.16-nightly.20261211.6081-arm64.zip",
-        "hash": "sha256-s/h2fM5ARF7bqHF5pN5mLX85fnn2XHIp80Q53Ycm/eQ="
+        "name": "T3-Code-0.1.17-nightly.20261212.6120-arm64.zip",
+        "hash": "sha256-YDsLKpjTyDBaKNfP5rkQOXxtP5WVD7+Y8HeEpSR363Q="
       }
     }
   }
