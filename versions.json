@@ -18,20 +18,20 @@
     }
   },
   "nightly": {
-    "tag": "v0.1.18-nightly.20261219.6478",
-    "version": "0.1.18-nightly.20261219.6478",
+    "tag": "v0.1.18-nightly.20261220.6517",
+    "version": "0.1.18-nightly.20261220.6517",
     "assets": {
       "x86_64-linux": {
         "name": "T3-Code-Nightly-x86_64.AppImage",
-        "hash": "sha256-WSv06LxDvTQQIW4cmA6AMovQWV0ir9fTDIbaD5IpRe0="
+        "hash": "sha256-m+rXAfLJGfs6GacR+mpGLy6PR0Goy6p7ronCZwGWSAk="
       },
       "aarch64-linux": {
         "name": "T3-Code-Nightly-arm64.AppImage",
-        "hash": "sha256-Kzicp77aunY9tHcsaKNaI4tH6OC2HNuiQe/hBDQhn+g="
+        "hash": "sha256-D77AnFKvORcvy16mbrl7C5khdCqLNS7MkdknfxWDw1A="
       },
       "aarch64-darwin": {
-        "name": "T3-Code-0.1.18-nightly.20261219.6478-arm64.zip",
-        "hash": "sha256-+mVP8EdY03i8WbXjSSt0x+AfeMDUD9w/OeW4zS9ty74="
+        "name": "T3-Code-0.1.18-nightly.20261220.6517-arm64.zip",
+        "hash": "sha256-bhiQq9OQ75uE5YfaN0BLwSnKpaBGnjkyQuiKM/AocLU="
       }
     }
   }
